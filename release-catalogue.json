@@ -1,8 +1,53 @@
 {
   "schemaVersion": 1,
   "repository": "contemptx/ftpsync-releases",
-  "generatedAt": "2026-11-29T08:37:40.283Z",
+  "generatedAt": "2026-11-29T15:00:44.652Z",
   "releases": [
+    {
+      "id": 462431111,
+      "tag_name": "v0.22.5",
+      "draft": false,
+      "prerelease": false,
+      "published_at": "2026-11-29T15:00:19Z",
+      "html_url": "https://github.com/contemptx/ftpsync-releases/releases/tag/v0.22.5",
+      "assets": [
+        {
+          "name": "FTPSYNC-0.22.5-windows-x86_64-Setup.exe",
+          "size": 11184246,
+          "browser_download_url": "https://github.com/contemptx/ftpsync-releases/releases/download/v0.22.5/FTPSYNC-0.22.5-windows-x86_64-Setup.exe",
+          "state": "uploaded",
+          "digest": "sha256:4b7661c9a162ee2e1438bbc19b3bdaf19ca9b6ac8a54ebd4bf668f9bef4d9a54"
+        },
+        {
+          "name": "FTPSYNC-0.22.5-windows-x86_64.exe",
+          "size": 45122048,
+          "browser_download_url": "https://github.com/contemptx/ftpsync-releases/releases/download/v0.22.5/FTPSYNC-0.22.5-windows-x86_64.exe",
+          "state": "uploaded",
+          "digest": "sha256:d35e24906e1112fb53920e2abb6102877a97edb24699eab95520a923ee67b45a"
+        },
+        {
+          "name": "RELEASE_NOTES.txt",
+          "size": 364,
+          "browser_download_url": "https://github.com/contemptx/ftpsync-releases/releases/download/v0.22.5/RELEASE_NOTES.txt",
+          "state": "uploaded",
+          "digest": "sha256:d34bc0d4745ee578c0b08fad5c2bba6653701d97324dea1240979ec73e30a36a"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 206,
+          "browser_download_url": "https://github.com/contemptx/ftpsync-releases/releases/download/v0.22.5/SHA256SUMS.txt",
+          "state": "uploaded",
+          "digest": "sha256:658a9fc9fc281f67b511807c099df7dd8e2068f5b16e2059fb593da3ef7c646a"
+        },
+        {
+          "name": "windows-x86_64.json",
+          "size": 3071,
+          "browser_download_url": "https://github.com/contemptx/ftpsync-releases/releases/download/v0.22.5/windows-x86_64.json",
+          "state": "uploaded",
+          "digest": "sha256:f3d53a736a1cf59dc1038842ed683dc6e7cd890a892d13144757fe56f5cbecd5"
+        }
+      ]
+    },
     {
       "id": 462203882,
       "tag_name": "v0.22.4",
