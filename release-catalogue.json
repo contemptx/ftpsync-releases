@@ -1,8 +1,53 @@
 {
   "schemaVersion": 1,
   "repository": "contemptx/ftpsync-releases",
-  "generatedAt": "2026-11-28T22:32:22.421Z",
+  "generatedAt": "2026-11-29T00:56:06.321Z",
   "releases": [
+    {
+      "id": 461976118,
+      "tag_name": "v0.22.0-rc.64",
+      "draft": false,
+      "prerelease": true,
+      "published_at": "2026-11-29T00:55:42Z",
+      "html_url": "https://github.com/contemptx/ftpsync-releases/releases/tag/v0.22.0-rc.64",
+      "assets": [
+        {
+          "name": "FTPSYNC-0.22.0-rc.64-windows-x86_64-Setup.exe",
+          "size": 11075759,
+          "browser_download_url": "https://github.com/contemptx/ftpsync-releases/releases/download/v0.22.0-rc.64/FTPSYNC-0.22.0-rc.64-windows-x86_64-Setup.exe",
+          "state": "uploaded",
+          "digest": "sha256:0c19d041e37235fd7b5991613aa5b50c403b4ce5ee0c961c5723000ab69a3627"
+        },
+        {
+          "name": "FTPSYNC-0.22.0-rc.64-windows-x86_64.exe",
+          "size": 44550656,
+          "browser_download_url": "https://github.com/contemptx/ftpsync-releases/releases/download/v0.22.0-rc.64/FTPSYNC-0.22.0-rc.64-windows-x86_64.exe",
+          "state": "uploaded",
+          "digest": "sha256:1e0af6051e1d606686d02d1489b0c28acae1824efa43c5b9e9a400300225b1da"
+        },
+        {
+          "name": "RELEASE_NOTES.txt",
+          "size": 259,
+          "browser_download_url": "https://github.com/contemptx/ftpsync-releases/releases/download/v0.22.0-rc.64/RELEASE_NOTES.txt",
+          "state": "uploaded",
+          "digest": "sha256:1dea3846f5663a6fe4331e60e5191664e3af91175d44027cdcaecb1246125612"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 218,
+          "browser_download_url": "https://github.com/contemptx/ftpsync-releases/releases/download/v0.22.0-rc.64/SHA256SUMS.txt",
+          "state": "uploaded",
+          "digest": "sha256:dfad5b6d87fca58abeb8c020d34334ee1d1f9c46486117dd3b3469c4ee9ac71b"
+        },
+        {
+          "name": "windows-x86_64.json",
+          "size": 2998,
+          "browser_download_url": "https://github.com/contemptx/ftpsync-releases/releases/download/v0.22.0-rc.64/windows-x86_64.json",
+          "state": "uploaded",
+          "digest": "sha256:ef5912d21002787efa833f9ea10850d1c9ceed96f42688eef1acc8ceca30d9f3"
+        }
+      ]
+    },
     {
       "id": 461905724,
       "tag_name": "v0.22.0-rc.63",
