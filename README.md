@@ -11,7 +11,7 @@ This repository contains installers, packaged applications, release notes and si
 <!-- FTPSYNC-DOWNLOADS:START -->
 | Edition | Current version | Published | Download |
 | --- | --- | --- | --- |
-| Windows Stable | 0.22.37 | 27 December 2026 | [Windows installer](https://github.com/contemptx/ftpsync-releases/releases/download/v0.22.37/FTPSYNC-0.22.37-windows-x86_64-Setup.exe) · [Release notes](https://github.com/contemptx/ftpsync-releases/releases/tag/v0.22.37) |
+| Windows Stable | 0.22.38 | 28 December 2026 | [Windows installer](https://github.com/contemptx/ftpsync-releases/releases/download/v0.22.38/FTPSYNC-0.22.38-windows-x86_64-Setup.exe) · [Release notes](https://github.com/contemptx/ftpsync-releases/releases/tag/v0.22.38) |
 | Windows Preview / beta | 0.22.0-rc.64 | 29 November 2026 | [Windows installer](https://github.com/contemptx/ftpsync-releases/releases/download/v0.22.0-rc.64/FTPSYNC-0.22.0-rc.64-windows-x86_64-Setup.exe) · [Release notes](https://github.com/contemptx/ftpsync-releases/releases/tag/v0.22.0-rc.64) |
 | Docker / NAS Preview | 0.22.0-rc.60 | 28 November 2026 | [amd64 bundle](https://github.com/contemptx/ftpsync-releases/releases/download/nas-v0.22.0-rc.60/FTPSYNC-NAS-0.22.0-rc.60-amd64.zip) · [arm64 bundle](https://github.com/contemptx/ftpsync-releases/releases/download/nas-v0.22.0-rc.60/FTPSYNC-NAS-0.22.0-rc.60-arm64.zip) · [Setup instructions](https://ftpsync.io/docker) |
 
@@ -19,11 +19,11 @@ This repository contains installers, packaged applications, release notes and si
 
 | Version | Channel | Published |
 | --- | --- | --- |
+| [0.22.38](https://github.com/contemptx/ftpsync-releases/releases/tag/v0.22.38) | Stable | 28 December 2026 |
 | [0.22.37](https://github.com/contemptx/ftpsync-releases/releases/tag/v0.22.37) | Stable | 27 December 2026 |
 | [0.22.36](https://github.com/contemptx/ftpsync-releases/releases/tag/v0.22.36) | Stable | 26 December 2026 |
 | [0.22.35](https://github.com/contemptx/ftpsync-releases/releases/tag/v0.22.35) | Stable | 26 December 2026 |
 | [0.22.34](https://github.com/contemptx/ftpsync-releases/releases/tag/v0.22.34) | Stable | 24 December 2026 |
-| [0.22.33](https://github.com/contemptx/ftpsync-releases/releases/tag/v0.22.33) | Stable | 22 December 2026 |
 
 [Full release archive](https://github.com/contemptx/ftpsync-releases/releases)
 <!-- FTPSYNC-DOWNLOADS:END -->
